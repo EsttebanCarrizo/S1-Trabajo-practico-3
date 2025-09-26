@@ -1,0 +1,101 @@
+[
+    {
+    "id": 4,
+    "nombreSuperHeroe": "Black Widow",
+    "nombreReal": "Natasha Romanoff",
+    "nombreSociedad": "Vigilante",
+    "edad": 33,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Ninguna conocida",
+    "poder": ["Maestra en combate", "Espionaje"],
+    "habilidadEspecial": "Entrenamiento de elite",
+    "aliado": ["Hawkeye"],
+    "enemigo": ["Taskmaster"]
+  },
+  {
+    "id": 5,
+    "nombreSuperHeroe": "Hulk",
+    "nombreReal": "Bruce Banner",
+    "nombreSociedad": "Vigilante",
+    "edad": 40,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Control emocional",
+    "poder": ["Fuerza bruta", "Resistencia"],
+    "habilidadEspecial": "Regeneracion rapida",
+    "aliado": ["Iroman"],
+    "enemigo": ["Loki"]
+  },
+  {
+    "id": 6,
+    "nombreSuperHeroe": "Captain Ametica",
+    "nombreReal": "Steve Rogers",
+    "nombreSociedad": "Vigilante",
+    "edad": 103,
+    "planetaOrigen": "Tierra",
+    "debilidad": "No tiene habilidades sobrehumana",
+    "poder": ["Fuerza aumentada", "Agilidad"],
+    "habilidadEspecial": "Escudo indestructible",
+    "aliado": ["Bucky Barnes"],
+    "enemigo": ["Red Skull"]
+  },
+  {
+    "id": 7,
+    "nombreSuperHeroe": "Doctor Strange",
+    "nombreReal": "Stephen Strange",
+    "nombreSociedad": "Hechicero Supremo",
+    "edad": 40,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Desconocida",
+    "poder": ["Magia", "Teletransportacion"],
+    "habilidadEspecial": "Hechizos porderosos",
+    "aliado": ["Wong"],
+    "enemigo": ["Dormammu"]
+  },
+  {
+    "id": 8,
+    "nombreSuperHeroe": "Sentry",
+    "nombreReal": "Robert Reynolds",
+    "nombreSociedad": "New Avengers",
+    "edad":30,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Control emocional",
+    "poder": ["Fuerza bruta", "Resistencia"],
+    "habilidadEspecial": "Recrearse",
+    "aliado": ["Yelena Belova"],
+    "enemigo": ["Void"]
+  },
+  {
+  "id": 9,
+  "nombreSuperHeroe": "Nova",
+  "nombreReal": "Helena Stratós",
+  "nombreSociedad": "Orden de la Llama Azul",
+  "edad": 3000,
+  "planetaOrigen": "Olimpia Prime",
+  "debilidad": "Conflictos sin lógica ni propósito",
+  "poder": ["Sabiduría táctica ancestral", "Control de energía mental", "Materialización de escudos etéreos"],
+  "habilidadEspecial": "Puede leer el pensamiento estratégico de sus enemigos y anticipar sus movimientos",
+  "aliado": ["Orion Flux", "Thalía Tempus"],
+  "enemigo": ["Caos Supremo", "Ignarus", "La Niebla del Olvido"]
+  },
+  {
+    "id": 10,
+    "nombreSuperHeroe": "Susconis",
+    "nombreReal": "Adrian Rodriguez",
+    "nombreSociedad": "Tecnovigilante",
+    "edad": 32,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Campos magnéticos intensos",
+    "poder": [
+        "Fuerza Bruta Aumentada",
+        "Vuelo Propulsado",
+        "Regeneración acelerada"
+    ],
+    "habilidadEspecial": "Plasma Térmico generado por traje",
+    "aliado": [
+        "Máquina de Guerra"
+    ],
+    "enemigo": [
+        "Calamidad"
+    ]
+}
+]
